@@ -72,7 +72,29 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/blog/";
               },
-            },{id: "post-sparkdiffusion-mitigating-the-high-sparsity-trap",
+            },{id: "post-sparkstreamer-a-unified-acceleration-framework-for-streaming-audio-visual-generation",
+        
+          title: "SparkStreamer: A Unified Acceleration Framework for Streaming Audio-Visual Generation",
+        
+        description: "Turning a 33B offline audio-visual diffusion model into chunk-by-chunk streaming inference down to a single consumer RTX 5090 GPU.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/sparkstreamer/";
+          
+        },
+      },{id: "post-sdg-state-dependent-gating-at-chunk-boundaries-for-linear-attention",
+        
+          title: "SDG: State-Dependent Gating at Chunk Boundaries for Linear Attention",
+        
+        description: "Introducing element-wise state-dependent forgetting at chunk boundaries while preserving parallel within-chunk linear attention.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/sdg/";
+          
+        },
+      },{id: "post-sparkdiffusion-mitigating-the-high-sparsity-trap",
         
           title: "SparkDiffusion: Mitigating the High-Sparsity Trap",
         
@@ -240,11 +262,21 @@ ninja.data = [{
           description: "3D RoPE-driven sparse-low-rank attention for efficient Diffusion Transformers.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/ropeslr/";
+            },},{id: "projects-sdg",
+          title: 'SDG',
+          description: "State-dependent element-wise gating at chunk boundaries for linear attention.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/sdg/";
             },},{id: "projects-sparkdiffusion",
           title: 'SparkDiffusion',
           description: "Unified framework for up to 265x single-GPU acceleration of visual generation.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/sparkdiffusion/";
+            },},{id: "projects-sparkstreamer",
+          title: 'SparkStreamer',
+          description: "Unified acceleration framework for 33B streaming audio-visual generation down to consumer GPUs.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/sparkstreamer/";
             },},{id: "teachings-data-science-fundamentals",
           title: 'Data Science Fundamentals',
           description: "This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.",
