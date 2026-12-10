@@ -2,7 +2,7 @@
 layout: page
 title: SparkDiffusion
 description: Unified framework for up to 265x single-GPU acceleration of visual generation.
-importance: 1
+importance: 2
 category: research
 github: https://github.com/AlibabaResearch/SparkDiffusion
 ---

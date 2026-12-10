@@ -2,7 +2,7 @@
 layout: page
 title: MISA
 description: Memory-efficient LLM optimization with module-wise importance sampling.
-importance: 7
+importance: 9
 category: research
 github: https://github.com/pkumelon/MISA
 ---

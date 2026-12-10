@@ -2,7 +2,7 @@
 layout: page
 title: Mixture of Distributions Matters
 description: Dynamic sparse attention for efficient video Diffusion Transformers.
-importance: 5
+importance: 7
 category: research
 github: https://github.com/pkumelon/MOD-DiT
 ---

@@ -2,7 +2,7 @@
 layout: page
 title: RoLA
 description: Rotary-positioned low-rank linear attention for efficient Diffusion Transformers.
-importance: 3
+importance: 5
 category: research
 github: https://github.com/AlibabaResearch/SparkDiffusion
 ---

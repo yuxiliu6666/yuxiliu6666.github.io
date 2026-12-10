@@ -2,7 +2,7 @@
 layout: page
 title: RoPeSLR
 description: 3D RoPE-driven sparse-low-rank attention for efficient Diffusion Transformers.
-importance: 4
+importance: 6
 category: research
 ---
 

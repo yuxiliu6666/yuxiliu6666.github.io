@@ -1,3 +1,30 @@
+@article{liu2026sparkstreamer,
+  title={SparkStreamer: A Unified Acceleration Framework for Streaming Audio-Visual Generation},
+  author={Liu*†, Yuxi and Huang*, Zhengyang and Sun*, Haiming and Ruan*, Shikun and Sun‡, Tengxu and Liu, Tianle and Ai, Baole and Wang, Ang and Li, Haoyu and Wang, Jiamang and Qu, Lin and Cai†, Yixiang and Zhang†, Zekun and Yuan‡, Kun},
+  journal={arXiv preprint},
+  year={2026},
+  arxiv={2612.04263},
+  website={https://sparkdiffusion-ar.github.io/},
+  code={https://github.com/AlibabaResearch/SparkDiffusion},
+  blog={/blog/2026/sparkstreamer/},
+  annotation={* Equal contribution; † Project leader; ‡ Corresponding author},
+  abstract={MiniMax-H3, a 33B diffusion model, generates video with stereo sound at a quality smaller models cannot match, but it renders whole clips offline, and its weights do not fit on a consumer card. SparkStreamer is a unified acceleration framework for streaming audio-visual generation: it turns the frozen H3 into a model that generates video and stereo sound chunk by chunk (0.7 s of 24 fps video per 5-latent chunk, 4 denoising steps), from text, a first frame and a camera trajectory, for 20 s video generation. Sparse attention and MXFP8 quantization enter the pipeline as training stages, each placed where streaming makes it learnable, so the released model is the accelerated model. A 20 s rollout generates 22.0x faster than native H3 on four H200 GPUs (33.0 s DiT, 14.6 fps); on four consumer RTX 5090 GPUs without NVLink, a 20 s rollout of the Stage-5 model finishes end to end in 96.62 s (23.3x faster than 50-step native H3 at 2,250 s) with constant per-chunk latency, and a single RTX 5090 runs this full 33B audio-visual model, finishing a 6.6 s request in 126.7 s within 29.1 GiB.},
+  selected={true}
+}
+
+@article{deng2026sdg,
+  title={SDG: State-Dependent Gating at Chunk Boundaries for Linear Attention},
+  author={Deng, Renjia and Liu, Yuxi and He, Yutong and Wang, Xue and Yuan‡, Kun},
+  journal={arXiv preprint},
+  year={2026},
+  arxiv={2611.26637},
+  code={https://github.com/lovekdl/SDG},
+  blog={/blog/2026/sdg/},
+  annotation={‡ Corresponding author},
+  abstract={Recent gated linear attention models use state-independent gates, computed from token representations without directly reading the recurrent memory. We introduce State-Dependent Gating (SDG), which computes element-wise gates from the change in memory over a chunk and applies them at the chunk boundary, providing state feedback for forgetting while preserving parallel computation within each chunk. We develop fused kernels for Gated DeltaNet, Kimi Delta Attention, Gated DeltaNet-2, and Mamba-3, provide theoretical analysis under a signal-noise model and ridge proximal interpretation, and demonstrate consistent improvements at the 1.3B scale trained on 100B tokens across language modeling, retrieval, and long-context understanding.},
+  selected={true}
+}
+
 @article{liu2026sparkdiffusion,
   title={SparkDiffusion: Mitigating the High-Sparsity Trap --- A Unified Framework for up to 265x Single-GPU Acceleration of Visual Generation},
   author={Liu*, Yuxi and Li*, Haoyu and Zhang*, Zekun and Sun‡, Tengxu and Cai, Yixiang and Li, Jiayong and Xia, Yifei and Liu, Tianle and Ai, Baole and Wang, Ang and Wang, Jiamang and Qu, Lin and Zhang, Kai and Yuan‡, Kun and Cui‡, Bin},
