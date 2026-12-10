@@ -13,5 +13,5 @@ The framework combines a short sparse warm-up, few-step trajectory-mixed distill
 
 - [arXiv](https://arxiv.org/abs/2609.23153)
 - [Project page](https://sparkdiffusion.github.io/)
-- [Code](https://github.com/AlibabaResearch/SparkDiffusion)
+- [Code](https://github.com/AlibabaResearch/SparkDiffusion) (**919 GitHub stars**)
 - [Research note](/blog/2026/sparkdiffusion/)

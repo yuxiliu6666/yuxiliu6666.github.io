@@ -13,6 +13,6 @@ By integrating **RoLA sparse attention** (before few-step distillation) and **MX
 
 - [arXiv](https://arxiv.org/abs/2612.04263)
 - [Project page](https://sparkdiffusion-ar.github.io/)
-- [Code](https://github.com/AlibabaResearch/SparkDiffusion)
+- [Code](https://github.com/AlibabaResearch/SparkDiffusion) (**919 GitHub stars**)
 - [Hugging Face](https://huggingface.co/alibabagroup/SparkStreamer-H3-33B-158F-4Step-FP8)
 - [Research note](/blog/2026/sparkstreamer/)

@@ -7,7 +7,7 @@
   website={https://sparkdiffusion-ar.github.io/},
   code={https://github.com/AlibabaResearch/SparkDiffusion},
   blog={/blog/2026/sparkstreamer/},
-  annotation={* Equal contribution; † Project leader; ‡ Corresponding author},
+  annotation={* Equal contribution; † Project leader; ‡ Corresponding author · 919 GitHub stars},
   abstract={MiniMax-H3, a 33B diffusion model, generates video with stereo sound at a quality smaller models cannot match, but it renders whole clips offline, and its weights do not fit on a consumer card. SparkStreamer is a unified acceleration framework for streaming audio-visual generation: it turns the frozen H3 into a model that generates video and stereo sound chunk by chunk (0.7 s of 24 fps video per 5-latent chunk, 4 denoising steps), from text, a first frame and a camera trajectory, for 20 s video generation. Sparse attention and MXFP8 quantization enter the pipeline as training stages, each placed where streaming makes it learnable, so the released model is the accelerated model. A 20 s rollout generates 22.0x faster than native H3 on four H200 GPUs (33.0 s DiT, 14.6 fps); on four consumer RTX 5090 GPUs without NVLink, a 20 s rollout of the Stage-5 model finishes end to end in 96.62 s (23.3x faster than 50-step native H3 at 2,250 s) with constant per-chunk latency, and a single RTX 5090 runs this full 33B audio-visual model, finishing a 6.6 s request in 126.7 s within 29.1 GiB.},
   selected={true}
 }
@@ -34,7 +34,7 @@
   website={https://sparkdiffusion.github.io/},
   code={https://github.com/AlibabaResearch/SparkDiffusion},
   blog={/blog/2026/sparkdiffusion/},
-  annotation={* Equal contribution; ‡ Corresponding author},
+  annotation={* Equal contribution; ‡ Corresponding author · 919 GitHub stars},
   abstract={Video diffusion transformers are expensive because attention dominates long spatiotemporal token sequences. We identify the high-sparsity trap: at extreme attention sparsity, step-local training losses keep decreasing while terminal generation quality stagnates or degrades. The trap is one of supervision: the dominant terminal errors originate in the high-noise structure-generation stage, and terminal-aligned training corrects terminal errors that substantially extended step-local training cannot. This yields a simple staging principle: first adapt the sparse architecture into a coarse prior, then correct the terminal distribution. We instantiate the principle as SparkDiffusion, a unified acceleration framework for visual generation that combines a short sparse warm-up, few-step trajectory-mixed distillation, and FP8 quantization with fused kernels. SparkDiffusion sustains 97% attention sparsity with strong visual quality on long-sequence 720P generation across Wan2.1/Wan2.2 backbones and T2V/I2V tasks, and 90% sparsity on Wan2.1-T2V-1.3B-480P. With 3-step CFG-free inference, SparkDiffusion achieves a 265x end-to-end speedup over the 50-step CFG dense baseline for Wan2.1-T2V-14B-720P on a single RTX 5090 (220x on H100), and denoises a Wan2.1-T2V-1.3B-480P video in 1.3s.},
   selected={true}
 }

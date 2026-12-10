@@ -34,6 +34,6 @@ Built on **vLLM-Omni** with custom block-sparse RoLA Triton kernels (SM90 TMA on
 
 - [arXiv](https://arxiv.org/abs/2612.04263)
 - [Project page](https://sparkdiffusion-ar.github.io/)
-- [Code](https://github.com/AlibabaResearch/SparkDiffusion)
+- [Code](https://github.com/AlibabaResearch/SparkDiffusion) (**919 GitHub stars**)
 - [Hugging Face Checkpoint](https://huggingface.co/alibabagroup/SparkStreamer-H3-33B-158F-4Step-FP8)
 - [Project](/projects/sparkstreamer/)

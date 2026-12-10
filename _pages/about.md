@@ -24,7 +24,7 @@ latest_posts:
   enabled: true
 ---
 
-Hi! I am Yuxi Liu (刘禹希). I am currently a 3rd-year Ph.D. student in Data Science at the [Center for Machine Learning Research](https://cmlr.pku.edu.cn/), Peking University (2023-2028), under the supervision of [Prof. Kun Yuan](https://kunyuan827.github.io/). I am currently a research intern at the **Tencent IEG World Model Team** (Dec 2026-present). Previously, I was a research intern at **Alibaba Tongyi Wanxiang Lab** (May 2026-Dec 2026), where I worked on **SparkDiffusion**, **SparkStreamer**, and sparse attention research for Alibaba's [**HappyWan**](https://www.happywan.com/) video generation model. Prior to this, I obtained my B.S. degree in Mathematics from Wuhan University (2019-2023).
+Hi! I am Yuxi Liu (刘禹希). I am currently a 4th-year Ph.D. student in Data Science at the [Center for Machine Learning Research](https://cmlr.pku.edu.cn/), Peking University (2023-2028), under the supervision of [Prof. Kun Yuan](https://kunyuan827.github.io/). I am currently a research intern at the **Tencent IEG World Model Team** (Dec 2026-present). Previously, I was a research intern at **Alibaba Tongyi Wanxiang Lab** (May 2026-Dec 2026), where I worked on [**SparkDiffusion** & **SparkStreamer**](https://github.com/AlibabaResearch/SparkDiffusion) (**919 GitHub stars**), as well as sparse attention research for Alibaba's [**HappyWan**](https://www.happywan.com/) video generation model. Prior to this, I obtained my B.S. degree in Mathematics from Wuhan University (2019-2023).
 
 I am currently interested in **Multimodal Large Language Models, Video Generation, and Video World Models**. I have served as a reviewer for top-tier conferences including ICML, NeurIPS, ICLR, and CVPR.
 
@@ -34,7 +34,7 @@ I am currently interested in **Multimodal Large Language Models, Video Generatio
 
 - **Research Intern**, Tencent IEG World Model Team, Dec 2026 - Present
 - **Research Intern**, Alibaba Tongyi Wanxiang Lab, May 2026 - Dec 2026
-  - Worked on efficient video and streaming audio-visual generation (**SparkDiffusion**, **SparkStreamer**) and participated in sparse attention research for Alibaba's [**HappyWan**](https://www.happywan.com/) video generation model.
+  - Worked on efficient video and streaming audio-visual generation ([**SparkDiffusion** & **SparkStreamer**](https://github.com/AlibabaResearch/SparkDiffusion), **919 GitHub stars**) and participated in sparse attention research for Alibaba's [**HappyWan**](https://www.happywan.com/) video generation model.
 
 ## 📖 Education
 
