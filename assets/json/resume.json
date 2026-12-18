@@ -117,18 +117,18 @@
   "certificates": [],
   "publications": [
     {
+      "name": "SDG: State-Dependent Gating at Chunk Boundaries for Linear Attention",
+      "publisher": "ICLR",
+      "releaseDate": "2027-01-01",
+      "url": "https://arxiv.org/abs/2611.26637",
+      "summary": "International Conference on Learning Representations (ICLR 2027)"
+    },
+    {
       "name": "SparkStreamer: A Unified Acceleration Framework for Streaming Audio-Visual Generation",
       "publisher": "arXiv preprint",
       "releaseDate": "2026-12-02",
       "url": "https://arxiv.org/abs/2612.04263",
       "summary": "Unified acceleration framework for 33B streaming audio-visual generation (arXiv:2612.04263)"
-    },
-    {
-      "name": "SDG: State-Dependent Gating at Chunk Boundaries for Linear Attention",
-      "publisher": "arXiv preprint",
-      "releaseDate": "2026-10-16",
-      "url": "https://arxiv.org/abs/2611.26637",
-      "summary": "State-dependent element-wise gating at chunk boundaries for linear attention (arXiv:2611.26637)"
     },
     {
       "name": "SparkDiffusion: Mitigating the High-Sparsity Trap --- A Unified Framework for up to 265x Single-GPU Acceleration of Visual Generation",
