@@ -63,13 +63,13 @@ cv:
         summary: "Renjia Deng, Yuxi Liu, Yutong He, Xue Wang, Kun Yuan‡. ‡ Corresponding author. [Code](https://github.com/lovekdl/SDG)"
 
       - title: "SparkStreamer: A Unified Acceleration Framework for Streaming Audio-Visual Generation"
-        publisher: arXiv preprint
+        publisher: Technical Report
         releaseDate: 2026
         url: https://arxiv.org/abs/2612.04263
         summary: "Yuxi Liu*†, Zhengyang Huang*, Haiming Sun*, Shikun Ruan*, Tengxu Sun‡, Tianle Liu, Baole Ai, Ang Wang, Haoyu Li, Jiamang Wang, Lin Qu, Yixiang Cai†, Zekun Zhang†, Kun Yuan‡. * Equal contribution; † Project leader; ‡ Corresponding author. [Project](https://sparkdiffusion-ar.github.io/) · [Code](https://github.com/AlibabaResearch/SparkDiffusion)"
 
       - title: "SparkDiffusion: Mitigating the High-Sparsity Trap --- A Unified Framework for up to 265x Single-GPU Acceleration of Visual Generation"
-        publisher: arXiv preprint
+        publisher: Technical Report
         releaseDate: 2026
         url: https://arxiv.org/abs/2609.23153
         summary: "Yuxi Liu*, Haoyu Li*, Zekun Zhang*, Tengxu Sun‡, Yixiang Cai, Jiayong Li, Yifei Xia, Tianle Liu, Baole Ai, Ang Wang, Jiamang Wang, Lin Qu, Kai Zhang, Kun Yuan‡, Bin Cui‡. * Equal contribution; ‡ Corresponding author. [Project](https://sparkdiffusion.github.io/) · [Code](https://github.com/AlibabaResearch/SparkDiffusion)"
@@ -117,7 +117,7 @@ cv:
         start_date: 2026
         end_date: present
         highlights:
-          - "[Paper](https://arxiv.org/abs/2612.04263) · [Project](https://sparkdiffusion-ar.github.io/) · [Code](https://github.com/AlibabaResearch/SparkDiffusion)"
+          - "Technical Report · [Paper](https://arxiv.org/abs/2612.04263) · [Project](https://sparkdiffusion-ar.github.io/) · [Code](https://github.com/AlibabaResearch/SparkDiffusion)"
 
       - name: SparkDiffusion
         url: /projects/sparkdiffusion/
@@ -125,7 +125,7 @@ cv:
         start_date: 2026
         end_date: present
         highlights:
-          - "[Paper](https://arxiv.org/abs/2609.23153) · [Project](https://sparkdiffusion.github.io/) · [Code](https://github.com/AlibabaResearch/SparkDiffusion)"
+          - "Technical Report · [Paper](https://arxiv.org/abs/2609.23153) · [Project](https://sparkdiffusion.github.io/) · [Code](https://github.com/AlibabaResearch/SparkDiffusion)"
 
       - name: SDG
         url: /projects/sdg/

@@ -32,6 +32,8 @@ This diagnosis yields a staging principle: **first adapt the sparse architecture
 
 ## Links
 
+Technical report.
+
 - [arXiv](https://arxiv.org/abs/2609.23153)
 - [Project page](https://sparkdiffusion.github.io/)
 - [Code](https://github.com/AlibabaResearch/SparkDiffusion) (**919 GitHub stars**)

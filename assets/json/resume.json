@@ -125,14 +125,14 @@
     },
     {
       "name": "SparkStreamer: A Unified Acceleration Framework for Streaming Audio-Visual Generation",
-      "publisher": "arXiv preprint",
+      "publisher": "Technical Report",
       "releaseDate": "2026-12-02",
       "url": "https://arxiv.org/abs/2612.04263",
       "summary": "Unified acceleration framework for 33B streaming audio-visual generation (arXiv:2612.04263)"
     },
     {
       "name": "SparkDiffusion: Mitigating the High-Sparsity Trap --- A Unified Framework for up to 265x Single-GPU Acceleration of Visual Generation",
-      "publisher": "arXiv preprint",
+      "publisher": "Technical Report",
       "releaseDate": "2026-09-19",
       "url": "https://arxiv.org/abs/2609.23153",
       "summary": "Unified framework for up to 265x single-GPU acceleration of visual generation (arXiv:2609.23153)"

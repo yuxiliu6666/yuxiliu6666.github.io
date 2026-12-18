@@ -32,6 +32,8 @@ Built on **vLLM-Omni** with custom block-sparse RoLA Triton kernels (SM90 TMA on
 
 ## Links
 
+Technical report.
+
 - [arXiv](https://arxiv.org/abs/2612.04263)
 - [Project page](https://sparkdiffusion-ar.github.io/)
 - [Code](https://github.com/AlibabaResearch/SparkDiffusion) (**919 GitHub stars**)
